@@ -1,0 +1,58 @@
+{
+  "name": "qpu",
+  "version": "1.1.1",
+  "description": "qpu.uuidna.com: the quantum MCP catalogue at /api/mcp beside its Lean-written Payload QFS site, on a Cloudflare Worker",
+  "author": "Tsvetan Rouschev (https://orcid.org/0009-0000-7312-9778)",
+  "license": "CC-BY-NC-ND-4.0",
+  "homepage": "https://qpu.uuidna.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/uuidna/qpu.git"
+  },
+  "type": "module",
+  "scripts": {
+    "prepare": "git config core.hooksPath .githooks || exit 0",
+    "dev": "wrangler dev --local --port 3000",
+    "deploy": "node src/quantum/uuid/programs/0/d/b/3/5/7/8/9/index.ts fakes && lake run site && wrangler deploy",
+    "next": "node src/quantum/uuid/programs/0/d/b/3/5/7/8/9/index.ts next",
+    "test": "node --test \"src/quantum/**/*_test.ts\" \"src/quantum/**/*.test.ts\"",
+    "test:ldt": "node --test \"src/quantum/**/*.ldt.ts\"",
+    "test:slh": "node --test \"src/quantum/**/*.slh.ts\"",
+    "test:vectors": "node --test \"src/quantum/**/*.vectors.ts\"",
+    "typecheck": "wrangler types && tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.worker.json"
+  },
+  "dependencies": {
+    "@eslint/js": "9.39.5",
+    "@modelcontextprotocol/server": "2.6.0",
+    "@payloadcms/plugin-nested-docs": "4.0.0-beta.14",
+    "@payloadcms/plugin-redirects": "4.0.0-beta.14",
+    "@payloadcms/sdk": "4.0.0-beta.14",
+    "@x402/core": "2.34.0",
+    "@x402/evm": "2.34.0",
+    "agents": "0.37.1",
+    "eslint": "9.39.5",
+    "graphql": "16.15.0",
+    "payload": "4.0.0-beta.14",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@payloadcms/codemod": "4.0.0-beta.14",
+    "@payloadcms/plugin-ecommerce": "4.0.0-beta.14",
+    "@payloadcms/plugin-form-builder": "4.0.0-beta.14",
+    "@payloadcms/plugin-import-export": "4.0.0-beta.14",
+    "@payloadcms/plugin-mcp": "4.0.0-beta.14",
+    "@payloadcms/plugin-multi-tenant": "4.0.0-beta.14",
+    "@payloadcms/plugin-search": "4.0.0-beta.14",
+    "@payloadcms/plugin-sentry": "4.0.0-beta.14",
+    "@payloadcms/plugin-seo": "4.0.0-beta.14",
+    "@payloadcms/plugin-stripe": "4.0.0-beta.14",
+    "@payloadcms/richtext-lexical": "4.0.0-beta.14",
+    "@types/node": "26.6.12",
+    "typescript": "6.0.3",
+    "wrangler": "4.176.0"
+  },
+  "engines": {
+    "node": ">=26.13.1"
+  },
+  "private": true
+}

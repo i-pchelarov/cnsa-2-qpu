@@ -1,0 +1,309 @@
+{
+  "retrieved": "2026-12-16",
+  "commit": "c719d09ba78c58c8a2083f0967c23fafb2e088bc",
+  "note": "byte-identical NIST ACVP internalProjection files (pinned at usnistgov/ACVP-Server commit c719d09ba78c58c8a2083f0967c23fafb2e088bc and by size + SHA-256), the NIST CAVP GCM archive, X-Wing draft vectors, CODATA 2022, and Nobel Physics 2.1",
+  "files": {
+    "ACVP-AES-GCM-1.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/master/gen-val/json-files/ACVP-AES-GCM-1.0/internalProjection.json",
+      "bytes": 22351,
+      "sha256": "0703118c1f751f32cdb8d32b8e54d5f80eb9bbe7bb99b83a6b0221cb40b34f0e",
+      "file": "ACVP-AES-GCM-1.0.json"
+    },
+    "ECDSA-KeyGen-FIPS186-5": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/master/gen-val/json-files/ECDSA-KeyGen-FIPS186-5/internalProjection.json",
+      "bytes": 32990,
+      "sha256": "92ecd4c54e50dfb8f3f5a8e820d0380408727261d16e3035c2f6b5fee01827ca",
+      "file": "ECDSA-KeyGen-FIPS186-5.json"
+    },
+    "ECDSA-KeyVer-FIPS186-5": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/master/gen-val/json-files/ECDSA-KeyVer-FIPS186-5/internalProjection.json",
+      "bytes": 17432,
+      "sha256": "b8c47508838e8fb9f57eac1fbfda75a4f0b7d340e3a685bc667a19fc8c8c4aaa",
+      "file": "ECDSA-KeyVer-FIPS186-5.json"
+    },
+    "ECDSA-SigGen-FIPS186-5": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/master/gen-val/json-files/ECDSA-SigGen-FIPS186-5/internalProjection.json",
+      "bytes": 2330483,
+      "sha256": "025a8ae9906d49e387d7c12fc8b721661797faf8ab39cef16ec8809d788a8a3d",
+      "file": "ECDSA-SigGen-FIPS186-5.json"
+    },
+    "ECDSA-SigVer-FIPS186-5": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/master/gen-val/json-files/ECDSA-SigVer-FIPS186-5/internalProjection.json",
+      "bytes": 183855,
+      "sha256": "45f9e9425e68b099d9c029e0e75ec04e9cc5943b60fa24cdb4d5af778f350b63",
+      "file": "ECDSA-SigVer-FIPS186-5.json"
+    },
+    "EDDSA-KeyGen-1.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/master/gen-val/json-files/EDDSA-KeyGen-1.0/internalProjection.json",
+      "bytes": 2042,
+      "sha256": "8847fbe4a18c980dab179c5dce182ebd0f9f990f409fa359665a8e67bee33fea",
+      "file": "EDDSA-KeyGen-1.0.json"
+    },
+    "EDDSA-KeyVer-1.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/master/gen-val/json-files/EDDSA-KeyVer-1.0/internalProjection.json",
+      "bytes": 2912,
+      "sha256": "46bc373003ed7c5ee2780587ea7518ea6952b0be1cb467f8632163debf591fc8",
+      "file": "EDDSA-KeyVer-1.0.json"
+    },
+    "EDDSA-SigGen-1.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/master/gen-val/json-files/EDDSA-SigGen-1.0/internalProjection.json",
+      "bytes": 101907,
+      "sha256": "794d58fb39f08de4f852d63cb98b95c39bcc38ea42c7d42d09e92c15dadd5d81",
+      "file": "EDDSA-SigGen-1.0.json"
+    },
+    "EDDSA-SigVer-1.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/master/gen-val/json-files/EDDSA-SigVer-1.0/internalProjection.json",
+      "bytes": 16771,
+      "sha256": "8556b9c48ef7ff209a9f866ed83e3c3881cfdd3c4c1ee1abe2602da69c1e97b0",
+      "file": "EDDSA-SigVer-1.0.json"
+    },
+    "LMS-keyGen-1.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/master/gen-val/json-files/LMS-keyGen-1.0/internalProjection.json",
+      "bytes": 3266,
+      "sha256": "41dd7cbb0d300282b57cfc3f3eeb9a4709feb6a17fa60f21713d5609531aefeb",
+      "file": "LMS-keyGen-1.0.json"
+    },
+    "LMS-sigGen-1.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/master/gen-val/json-files/LMS-sigGen-1.0/internalProjection.json",
+      "bytes": 160788,
+      "sha256": "32c6d19ce7af41eac61f2cb005c63a2eaaf5bbed2d6942954e23cece4bc2cbdc",
+      "file": "LMS-sigGen-1.0.json"
+    },
+    "LMS-sigVer-1.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/master/gen-val/json-files/LMS-sigVer-1.0/internalProjection.json",
+      "bytes": 65292,
+      "sha256": "298bf08f3dab576483b731dc58a4feab18b93e1e741bc6192133285962cf77dd",
+      "file": "LMS-sigVer-1.0.json"
+    },
+    "ML-DSA-keyGen-FIPS204": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/master/gen-val/json-files/ML-DSA-keyGen-FIPS204/internalProjection.json",
+      "bytes": 882437,
+      "sha256": "d4f2771fcb883f8cb77503b6e10416b0e2d4f7c20f5cd4998fa387a3b8ac9c8c",
+      "file": "ML-DSA-keyGen-FIPS204.json"
+    },
+    "ML-DSA-sigGen-FIPS204": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/master/gen-val/json-files/ML-DSA-sigGen-FIPS204/internalProjection.json",
+      "bytes": 8959562,
+      "sha256": "ba88872cab864233a00a440bd8702fc6592ab28c46f556d608c82e36a6b0d3b6",
+      "file": "ML-DSA-sigGen-FIPS204.json"
+    },
+    "ML-DSA-sigVer-FIPS204": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/master/gen-val/json-files/ML-DSA-sigVer-FIPS204/internalProjection.json",
+      "bytes": 4641144,
+      "sha256": "4854f7925098fab1a5d934ad9d18c7173588257fded326749977630d5fe9173a",
+      "file": "ML-DSA-sigVer-FIPS204.json"
+    },
+    "ML-KEM-encapDecap-FIPS203": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/master/gen-val/json-files/ML-KEM-encapDecap-FIPS203/internalProjection.json",
+      "bytes": 1466549,
+      "sha256": "42d4cf0816c9998fd43259ffd28773944be096a94dff2140346fa3f6de75f055",
+      "file": "ML-KEM-encapDecap-FIPS203.json"
+    },
+    "ML-KEM-keyGen-FIPS203": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/master/gen-val/json-files/ML-KEM-keyGen-FIPS203/internalProjection.json",
+      "bytes": 558841,
+      "sha256": "1708c2d54d17a53577cd56694c002ef7a6687baaf05d567a077fee770a56d713",
+      "file": "ML-KEM-keyGen-FIPS203.json"
+    },
+    "SHA2-384-1.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/master/gen-val/json-files/SHA2-384-1.0/internalProjection.json",
+      "bytes": 5836715,
+      "sha256": "b22d80da99444af78feecaaae49493ee6189f1e6675e49db8764fb77bf16e847",
+      "file": "SHA2-384-1.0.json"
+    },
+    "SHA2-224-1.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/c719d09ba78c58c8a2083f0967c23fafb2e088bc/gen-val/json-files/SHA2-224-1.0/internalProjection.json",
+      "bytes": 2972459,
+      "sha256": "288d0a4dbec49759c63462ca9e4bd82b794e27f50605c8fca7fad0a415649ca9",
+      "file": "SHA2-224-1.0.json"
+    },
+    "SHA2-256-1.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/c719d09ba78c58c8a2083f0967c23fafb2e088bc/gen-val/json-files/SHA2-256-1.0/internalProjection.json",
+      "bytes": 1006446,
+      "sha256": "a7e0bf4f5c661f1787b343bf3ae1a809b1e62f8fb2c8a627791510d03a570a6c",
+      "file": "SHA2-256-1.0.json"
+    },
+    "SHA2-512-1.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/master/gen-val/json-files/SHA2-512-1.0/internalProjection.json",
+      "bytes": 2020454,
+      "sha256": "2b514c517a2ef150d240efc52fdb2c4127925f0b4291b5a5b9153515e0ec7478",
+      "file": "SHA2-512-1.0.json"
+    },
+    "SHA2-512-224-1.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/c719d09ba78c58c8a2083f0967c23fafb2e088bc/gen-val/json-files/SHA2-512-224-1.0/internalProjection.json",
+      "bytes": 5918467,
+      "sha256": "b596a90659713c52091ea9946e80145aae016ef730c956e5ee4850cf112709a9",
+      "file": "SHA2-512-224-1.0.json"
+    },
+    "SHA2-512-256-1.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/c719d09ba78c58c8a2083f0967c23fafb2e088bc/gen-val/json-files/SHA2-512-256-1.0/internalProjection.json",
+      "bytes": 1932711,
+      "sha256": "fb813c4f42c748931978c4b5e6192d52ea156ff4e0797cbbebdf95458c816e5b",
+      "file": "SHA2-512-256-1.0.json"
+    },
+    "SHA3-224-2.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/c719d09ba78c58c8a2083f0967c23fafb2e088bc/gen-val/json-files/SHA3-224-2.0/internalProjection.json",
+      "bytes": 1341651,
+      "sha256": "9ae4b1480d15526b29498d442125dfcfe80d74fe74c1b56fa840b1fae702ae34",
+      "file": "SHA3-224-2.0.json"
+    },
+    "SHA3-256-2.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/c719d09ba78c58c8a2083f0967c23fafb2e088bc/gen-val/json-files/SHA3-256-2.0/internalProjection.json",
+      "bytes": 1217364,
+      "sha256": "dba4689436c7e440e61dc517210def3e8e09e50c0e9eff29ea66d89bdd0f2c63",
+      "file": "SHA3-256-2.0.json"
+    },
+    "SHA3-384-2.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/c719d09ba78c58c8a2083f0967c23fafb2e088bc/gen-val/json-files/SHA3-384-2.0/internalProjection.json",
+      "bytes": 1170822,
+      "sha256": "e9eae46bd676dc82e911dcc3af92ef0093e0118615b62ab431086fce47574396",
+      "file": "SHA3-384-2.0.json"
+    },
+    "SHA3-512-2.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/c719d09ba78c58c8a2083f0967c23fafb2e088bc/gen-val/json-files/SHA3-512-2.0/internalProjection.json",
+      "bytes": 1148507,
+      "sha256": "b0521468a178f7fd362d63319aa69b708885d08f0c71cee99ac70729f5bdf64b",
+      "file": "SHA3-512-2.0.json"
+    },
+    "SHAKE-128-FIPS202": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/c719d09ba78c58c8a2083f0967c23fafb2e088bc/gen-val/json-files/SHAKE-128-FIPS202/internalProjection.json",
+      "bytes": 871436,
+      "sha256": "1cbebb33db1f7e86ca265f89705dfac95cf90e8e0807b378e088af42cd0ae5db",
+      "file": "SHAKE-128-FIPS202.json"
+    },
+    "SHAKE-256-FIPS202": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/c719d09ba78c58c8a2083f0967c23fafb2e088bc/gen-val/json-files/SHAKE-256-FIPS202/internalProjection.json",
+      "bytes": 953531,
+      "sha256": "a9348d17e009cad62a2baa70160353f5bca936a27116f60dd5811f39b91c6991",
+      "file": "SHAKE-256-FIPS202.json"
+    },
+    "HMAC-SHA2-256-2.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/c719d09ba78c58c8a2083f0967c23fafb2e088bc/gen-val/json-files/HMAC-SHA2-256-2.0/internalProjection.json",
+      "bytes": 81364,
+      "sha256": "a9d0734b93aee71bc6f30b47daab782fd96b39688afe4fbddb009e99402ec989",
+      "file": "HMAC-SHA2-256-2.0.json"
+    },
+    "HMAC-SHA2-384-2.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/c719d09ba78c58c8a2083f0967c23fafb2e088bc/gen-val/json-files/HMAC-SHA2-384-2.0/internalProjection.json",
+      "bytes": 88526,
+      "sha256": "0ffa9332b9430ae94cfac0f23b3843293903fa34a3ac9c11a8af2bfdf7276ed3",
+      "file": "HMAC-SHA2-384-2.0.json"
+    },
+    "HMAC-SHA2-512-2.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/c719d09ba78c58c8a2083f0967c23fafb2e088bc/gen-val/json-files/HMAC-SHA2-512-2.0/internalProjection.json",
+      "bytes": 90974,
+      "sha256": "ea6e03f012d5237b95421b7d50c504f8ab010c4f7f18cd46fe61d8912d3442a0",
+      "file": "HMAC-SHA2-512-2.0.json"
+    },
+    "HMAC-SHA3-256-2.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/c719d09ba78c58c8a2083f0967c23fafb2e088bc/gen-val/json-files/HMAC-SHA3-256-2.0/internalProjection.json",
+      "bytes": 90160,
+      "sha256": "a13ad967cf3752a11d5cb9bcb3e8eb10ea808f7c9087b768e434ccc6bbed4c89",
+      "file": "HMAC-SHA3-256-2.0.json"
+    },
+    "HMAC-SHA3-512-2.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/c719d09ba78c58c8a2083f0967c23fafb2e088bc/gen-val/json-files/HMAC-SHA3-512-2.0/internalProjection.json",
+      "bytes": 82376,
+      "sha256": "d80da2085d5f2fcaabf96282b9d20737af4184de1aa749efa93b262612f6fced",
+      "file": "HMAC-SHA3-512-2.0.json"
+    },
+    "PBKDF-1.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/c719d09ba78c58c8a2083f0967c23fafb2e088bc/gen-val/json-files/PBKDF-1.0/internalProjection.json",
+      "bytes": 30813,
+      "sha256": "09d0742e01e1ddfa484eeb1cbae3d2061620ebd6dc85fdabdbb2679713a6269f",
+      "file": "PBKDF-1.0.json"
+    },
+    "XECDH-keyGen-RFC7748": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/c719d09ba78c58c8a2083f0967c23fafb2e088bc/gen-val/json-files/XECDH-keyGen-RFC7748/internalProjection.json",
+      "bytes": 6351,
+      "sha256": "c01625bbb98b6aeba3eb5c2191fc271ade7c47ad5bf6780232d3c864603cd9b7",
+      "file": "XECDH-keyGen-RFC7748.json"
+    },
+    "XECDH-keyVer-RFC7748": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/c719d09ba78c58c8a2083f0967c23fafb2e088bc/gen-val/json-files/XECDH-keyVer-RFC7748/internalProjection.json",
+      "bytes": 11091,
+      "sha256": "be3e627065ed879028096adf53d05c68718bc3e438ab17de0b059c0ed9f9f7df",
+      "file": "XECDH-keyVer-RFC7748.json"
+    },
+    "XECDH-SSC-RFC7748": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/c719d09ba78c58c8a2083f0967c23fafb2e088bc/gen-val/json-files/XECDH-SSC-RFC7748/internalProjection.json",
+      "bytes": 34128,
+      "sha256": "8cb5804c341c48caada3a2d37da13b7a37ff2930a77efa9afd2736e708debd37",
+      "file": "XECDH-SSC-RFC7748.json"
+    },
+    "X-WING-keyGen-1.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/c719d09ba78c58c8a2083f0967c23fafb2e088bc/gen-val/json-files/X-WING-keyGen-1.0/internalProjection.json",
+      "bytes": 67520,
+      "sha256": "d9f110671dc82c358dca3105d23b9859f7486abc142e120d505f534dd85b982d",
+      "file": "X-WING-keyGen-1.0.json"
+    },
+    "X-WING-encapDecap-1.0": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/c719d09ba78c58c8a2083f0967c23fafb2e088bc/gen-val/json-files/X-WING-encapDecap-1.0/internalProjection.json",
+      "bytes": 203813,
+      "sha256": "36bc3d0ade80cdeb79c1f40837d078f50d74fbd822b7e27fb5b0d030e3f7ae55",
+      "file": "X-WING-encapDecap-1.0.json"
+    },
+    "LMS-sigGen-SP800-208": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/c719d09ba78c58c8a2083f0967c23fafb2e088bc/gen-val/json-files/LMS-sigGen-SP800-208/internalProjection.json",
+      "bytes": 399691,
+      "sha256": "10c3cd4be12a8cf58bf4c3e2cf63b61b88688e7e7a9892eda01373538227968e",
+      "file": "LMS-sigGen-SP800-208.json"
+    },
+    "LMS-sigVer-SP800-208": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/c719d09ba78c58c8a2083f0967c23fafb2e088bc/gen-val/json-files/LMS-sigVer-SP800-208/internalProjection.json",
+      "bytes": 115680,
+      "sha256": "015bb30cb60d4fb24bc69d0cb074965c5fd10d1c70b01d09a5914d4947e2dedf",
+      "file": "LMS-sigVer-SP800-208.json"
+    },
+    "gcmtestvectors": {
+      "source": "https://csrc.nist.gov/CSRC/media/Projects/Cryptographic-Algorithm-Validation-Program/documents/mac/gcmtestvectors.zip",
+      "bytes": 9154174,
+      "sha256": "f9fc479e134cde2980b3bb7cddbcb567b2cd96fd753835243ed067699f26a023",
+      "note": "NIST CAVP GCM response files (CAVS 14.0, 2012): AES-128, -192 and -256, encrypt and decrypt, 7875 cases each",
+      "file": "gcmtestvectors.zip"
+    },
+    "xwing-test-vectors": {
+      "source": "https://raw.githubusercontent.com/dconnolly/draft-connolly-cfrg-xwing-kem/main/spec/test-vectors.json",
+      "bytes": 15177,
+      "sha256": "409efe197550b22985b4a0419418a0c5f2c2b193426c55bd998399ec8d3e614d",
+      "file": "xwing-test-vectors.json"
+    },
+    "SLH-DSA-keyGen-FIPS205": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/master/gen-val/json-files/SLH-DSA-keyGen-FIPS205/internalProjection.json",
+      "bytes": 75294,
+      "sha256": "37e3005b8c9592ea602157e46eb7d9cd17d95455b9c5fc0c1a1a4726609c8592",
+      "file": "SLH-DSA-keyGen-FIPS205.json"
+    },
+    "SLH-DSA-sigGen-FIPS205": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/master/gen-val/json-files/SLH-DSA-sigGen-FIPS205/internalProjection.json",
+      "bytes": 38236348,
+      "sha256": "88ebee9d9aa95a38cd4ecf6c0bb63668782c3af9a931acbcd6364f86e6693347",
+      "file": "SLH-DSA-sigGen-FIPS205.json"
+    },
+    "SLH-DSA-sigVer-FIPS205": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/master/gen-val/json-files/SLH-DSA-sigVer-FIPS205/internalProjection.json",
+      "bytes": 30797642,
+      "sha256": "fc63f0985992bad1e68d24a74b3eec2b82199b4a94b06ba7195b61c44ec092d0",
+      "file": "SLH-DSA-sigVer-FIPS205.json"
+    },
+    "DetECDSA-SigGen-FIPS186-5": {
+      "source": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/master/gen-val/json-files/DetECDSA-SigGen-FIPS186-5/internalProjection.json",
+      "bytes": 2242078,
+      "sha256": "161813f3e67428d2ec656ef63a179efa95cf649d321fa7f7ae9333c8f57cc59e",
+      "file": "DetECDSA-SigGen-FIPS186-5.json"
+    },
+    "CODATA-2022-allascii": {
+      "source": "https://physics.nist.gov/cuu/Constants/Table/allascii.txt",
+      "bytes": 40801,
+      "sha256": "77fb90e66c40db3e6eb16630bc9c88e4c7c8beddbe5e71be406f2f26e3f67e67",
+      "file": "codata-2022-allascii.txt"
+    },
+    "nobel-2.1-physics": {
+      "source": "https://api.nobelprize.org/2.1/nobelPrizes?nobelPrizeCategory=phy&limit=200",
+      "bytes": 163882,
+      "sha256": "160c6be3f27dd1fb7bcf81a6442f12998859d58ba513c153635fd6dd6ac45528",
+      "note": "the physics prizes 1901 to 2026 as api.nobelprize.org gives them, CC0, cited as the data source: 126 records naming 230 laureates, each record with its year, its category and the work each motivation states. The narrowest query that names a laureate's work; retrieved 2026-12-12 in one fetch, never polled, as its terms ask. Read by lean/Qpu/Physics/Laureate.lean",
+      "file": "nobel-2.1-physics.json"
+    }
+  }
+}

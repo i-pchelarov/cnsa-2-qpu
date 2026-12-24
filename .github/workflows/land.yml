@@ -1,0 +1,73 @@
+# Land a pull request once its checks are green, then deploy: no hand merges it and no hand starts the deploy.
+# It runs when ci finishes on a pull request of this repository (never a fork; ci builds a pull request's branch on
+# push, so its push runs count), reads every check and every workflow run on that head, and
+# merges only when all of them have passed: a run still queued has no check yet, so the runs are read too. A merge made
+# here is pushed by this workflow's token, which starts no push workflows, so the four gate workflows (alpine,
+# lean-verify, site, test) and the deploy are each dispatched here against the new main head: the head is checked
+# again, and release reads a green run on it. The pull request's code is never checked out or run by this workflow.
+name: land
+on:
+  workflow_run:
+    workflows: [ci]
+    types: [completed]
+permissions:
+  contents: write
+  pull-requests: write
+  checks: read
+  actions: write
+concurrency:
+  group: land-${{ github.event.workflow_run.head_sha }}
+  cancel-in-progress: false
+jobs:
+  land:
+    if: >-
+      (github.event.workflow_run.event == 'pull_request' || github.event.workflow_run.event == 'workflow_dispatch' || (github.event.workflow_run.event == 'push' && github.event.workflow_run.name == 'ci')) &&
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+      HEAD_BRANCH: ${{ github.event.workflow_run.head_branch }}
+    steps:
+      - name: find the open pull request of this head
+        id: pr
+        run: |
+          number=$(gh pr list --state open --base main --head "$HEAD_BRANCH" --json number,headRefOid,isDraft \
+            --jq "map(select(.headRefOid == \"$HEAD_SHA\" and (.isDraft | not))) | .[0].number // empty")
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+      - name: a run this head is holding for approval is named, never read as a pass
+        if: steps.pr.outputs.number != ''
+        run: |
+          for id in $(gh api "repos/$GH_REPO/actions/runs?head_sha=$HEAD_SHA&per_page=100" \
+            --jq '[.workflow_runs[] | select(.conclusion == "action_required") | .id] | .[]'); do
+            echo "run $id on $HEAD_SHA is held for approval, so its check has no verdict and the merge waits: a person approves it, this workflow does not" | tee -a "$GITHUB_STEP_SUMMARY"
+          done
+      - name: every check and every workflow run on the head has passed
+        id: green
+        if: steps.pr.outputs.number != ''
+        run: |
+          checks=$(gh api "repos/$GH_REPO/commits/$HEAD_SHA/check-runs?per_page=100" \
+            --jq '[.check_runs[] | select(.name != "land") | select(.status != "completed" or (.conclusion != "success" and .conclusion != "skipped" and .conclusion != "neutral"))] | length')
+          runs=$(gh api "repos/$GH_REPO/actions/runs?head_sha=$HEAD_SHA&per_page=100" \
+            --jq '[.workflow_runs[] | select(.name != "land") | select(.status != "completed")] | length')
+          echo "pending=$((checks + runs))" >> "$GITHUB_OUTPUT"
+      - name: merge, then start the gate workflows and the deploy
+        if: steps.pr.outputs.number != '' && steps.green.outputs.pending == '0'
+        run: |
+          state=$(gh pr view "${{ steps.pr.outputs.number }}" --json mergeStateStatus --jq .mergeStateStatus)
+          if [ "$state" = "BEHIND" ]; then
+            gh pr update-branch "${{ steps.pr.outputs.number }}"
+            gh workflow run ci.yml --ref "$HEAD_BRANCH"
+            echo "updated PR #${{ steps.pr.outputs.number }} onto main and dispatched ci on $HEAD_BRANCH: land runs again on that run" | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          if [ "$state" = "DIRTY" ] || [ "$state" = "BLOCKED" ] || [ "$state" = "DRAFT" ]; then
+            echo "refused to merge PR #${{ steps.pr.outputs.number }}: mergeStateStatus=$state; land runs again on the next ci run of this head and merges when that state clears" | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          gh pr merge "${{ steps.pr.outputs.number }}" --squash --delete-branch --match-head-commit "$HEAD_SHA"
+          gh workflow run ci.yml --ref main
+          gh workflow run deploy.yml --ref main -f pull_request="${{ steps.pr.outputs.number }}" -f head="$HEAD_SHA"

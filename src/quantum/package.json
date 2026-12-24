@@ -1,0 +1,86 @@
+{
+  "name": "@uuidna/qpu",
+  "description": "An exact quantum processing unit served over MCP",
+  "version": "1.1.1",
+  "license": "CC-BY-NC-ND-4.0",
+  "author": "Tsvetan Rouschev (https://orcid.org/0009-0000-7312-9778)",
+  "homepage": "https://qpu.uuidna.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/uuidna/qpu.git",
+    "directory": "src/quantum"
+  },
+  "bugs": {
+    "url": "https://github.com/uuidna/qpu/issues"
+  },
+  "keywords": [
+    "qpu",
+    "quantum-computing",
+    "mcp",
+    "model-context-protocol",
+    "lean4",
+    "formal-verification",
+    "nist",
+    "post-quantum-cryptography",
+    "fips-203",
+    "fips-204",
+    "fips-205",
+    "cnsa-2.0",
+    "payloadcms",
+    "cloudflare-workers",
+    "iso-4879",
+    "uuidna"
+  ],
+  "type": "module",
+  "bin": {
+    "qpu-next": "./uuid/programs/0/d/b/3/5/7/8/9/index.ts"
+  },
+  "scripts": {
+    "next": "node ./uuid/programs/0/d/b/3/5/7/8/9/index.ts next"
+  },
+  "exports": {
+    ".": "./uuid/programs/4/e/e/2/4/5/e/a/index.ts",
+    "./unit": "./uuid/programs/3/2/9/8/5/d/5/6/index.ts",
+    "./mcp": "./uuid/programs/3/8/5/9/0/2/0/f/index.ts",
+    "./serve": "./uuid/programs/7/6/a/e/5/0/3/9/index.ts",
+    "./blocks": "./uuid/programs/2/7/1/a/7/6/4/9/index.ts",
+    "./apis": "./uuid/programs/apis/index.ts",
+    "./feeds": "./uuid/programs/0/4/c/1/d/3/c/1/index.ts",
+    "./discovery-document": "./uuid/programs/4/5/c/e/7/5/2/9/index.ts",
+    "./version": "./uuid/programs/c/0/7/0/9/8/4/3/index.ts",
+    "./roles": "./uuid/programs/0/c/f/1/4/0/c/c/index.ts",
+    "./machine": "./uuid/programs/3/3/0/8/2/1/e/a/index.ts",
+    "./machine-run": "./uuid/programs/0/d/b/3/5/7/8/9/index.ts",
+    "./prose": "./uuid/programs/5/9/e/4/9/1/a/4/index.ts",
+    "./address": "./uuid/programs/1/6/4/f/0/6/2/1/index.ts",
+    "./jsonld": "./uuid/programs/1/9/a/6/8/a/6/f/index.ts",
+    "./tenants": "./uuid/programs/3/a/4/f/9/2/3/c/index.ts",
+    "./theorems": "./uuid/programs/3/f/0/e/7/a/6/f/index.ts",
+    "./script-doors": "./uuid/programs/2/f/b/0/0/f/c/e/index.ts",
+    "./release": "./uuid/programs/6/6/5/9/1/f/5/8/index.ts",
+    "./payload-vocabulary": "./uuid/programs/d/3/4/e/6/b/9/a/index.ts",
+    "./discovery": "./uuid/programs/c/7/b/f/7/4/4/1/index.ts",
+    "./config": "./uuid/programs/d/e/a/3/e/d/e/1/index.ts",
+    "./engine": "./uuid/programs/b/f/6/7/0/2/c/f/index.ts",
+    "./page-seed": "./uuid/programs/3/9/4/0/5/6/c/e/index.ts",
+    "./iso": "./uuid/programs/b/4/2/5/4/0/d/7/index.ts",
+    "./nist": "./uuid/programs/nist/index.ts",
+    "./nested": "./uuid/programs/1/8/a/3/8/3/8/c/index.ts",
+    "./waves": "./uuid/programs/8/d/7/0/6/e/9/6/index.ts",
+    "./mcp-apps": "./uuid/programs/c/d/6/5/1/d/5/8/index.ts",
+    "./sdk": "./uuid/programs/sdk/index.ts",
+    "./sdk-index": "./uuid/programs/sdk/schema/index.ts",
+    "./gqai": "./uuid/programs/gqai/index.ts",
+    "./clay": "./uuid/programs/clay/thousand/index.ts",
+    "./seo": "./uuid/programs/seo/index.ts",
+    "./rbac": "./uuid/programs/rbac/index.ts",
+    "./os": "./uuid/programs/e/7/a/6/d/5/2/2/index.ts"
+  },
+  "dependencies": {
+    "agents": "0.37.0",
+    "@modelcontextprotocol/server": "2.5.0",
+    "@x402/core": "2.34.0",
+    "@x402/evm": "2.34.0",
+    "zod": "4.6.7"
+  }
+}
