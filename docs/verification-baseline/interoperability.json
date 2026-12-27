@@ -1,0 +1,334 @@
+[
+  {
+    "provider": "uuidna → uuidna",
+    "algorithm": "SHA-384",
+    "operation": "digest equality",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna → uuidna",
+    "algorithm": "SHA-512",
+    "operation": "digest equality",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna → uuidna",
+    "algorithm": "AES-256-GCM",
+    "operation": "encrypt → decrypt",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna → uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "sender → receiver",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna → uuidna",
+    "algorithm": "ML-DSA-87",
+    "operation": "sign → verify",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna → uuidna",
+    "algorithm": "LMS",
+    "operation": "sign → verify",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna → openssl",
+    "algorithm": "SHA-384",
+    "operation": "digest equality",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna → openssl",
+    "algorithm": "SHA-512",
+    "operation": "digest equality",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna → openssl",
+    "algorithm": "AES-256-GCM",
+    "operation": "encrypt → decrypt",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna → openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "sender → receiver",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna → openssl",
+    "algorithm": "ML-DSA-87",
+    "operation": "sign → verify",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna → openssl",
+    "algorithm": "LMS",
+    "operation": "sign → verify",
+    "status": "UNSUPPORTED",
+    "reason": "No adapter capability"
+  },
+  {
+    "provider": "uuidna → noble",
+    "algorithm": "SHA-384",
+    "operation": "digest equality",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna → noble",
+    "algorithm": "SHA-512",
+    "operation": "digest equality",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna → noble",
+    "algorithm": "AES-256-GCM",
+    "operation": "encrypt → decrypt",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna → noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "sender → receiver",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna → noble",
+    "algorithm": "ML-DSA-87",
+    "operation": "sign → verify",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna → noble",
+    "algorithm": "LMS",
+    "operation": "sign → verify",
+    "status": "UNSUPPORTED",
+    "reason": "No adapter capability"
+  },
+  {
+    "provider": "openssl → uuidna",
+    "algorithm": "SHA-384",
+    "operation": "digest equality",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl → uuidna",
+    "algorithm": "SHA-512",
+    "operation": "digest equality",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl → uuidna",
+    "algorithm": "AES-256-GCM",
+    "operation": "encrypt → decrypt",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl → uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "sender → receiver",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl → uuidna",
+    "algorithm": "ML-DSA-87",
+    "operation": "sign → verify",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl → uuidna",
+    "algorithm": "LMS",
+    "operation": "sign → verify",
+    "status": "UNSUPPORTED",
+    "reason": "No adapter capability"
+  },
+  {
+    "provider": "openssl → openssl",
+    "algorithm": "SHA-384",
+    "operation": "digest equality",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl → openssl",
+    "algorithm": "SHA-512",
+    "operation": "digest equality",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl → openssl",
+    "algorithm": "AES-256-GCM",
+    "operation": "encrypt → decrypt",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl → openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "sender → receiver",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl → openssl",
+    "algorithm": "ML-DSA-87",
+    "operation": "sign → verify",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl → openssl",
+    "algorithm": "LMS",
+    "operation": "sign → verify",
+    "status": "UNSUPPORTED",
+    "reason": "No adapter capability"
+  },
+  {
+    "provider": "openssl → noble",
+    "algorithm": "SHA-384",
+    "operation": "digest equality",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl → noble",
+    "algorithm": "SHA-512",
+    "operation": "digest equality",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl → noble",
+    "algorithm": "AES-256-GCM",
+    "operation": "encrypt → decrypt",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl → noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "sender → receiver",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl → noble",
+    "algorithm": "ML-DSA-87",
+    "operation": "sign → verify",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl → noble",
+    "algorithm": "LMS",
+    "operation": "sign → verify",
+    "status": "UNSUPPORTED",
+    "reason": "No adapter capability"
+  },
+  {
+    "provider": "noble → uuidna",
+    "algorithm": "SHA-384",
+    "operation": "digest equality",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble → uuidna",
+    "algorithm": "SHA-512",
+    "operation": "digest equality",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble → uuidna",
+    "algorithm": "AES-256-GCM",
+    "operation": "encrypt → decrypt",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble → uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "sender → receiver",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble → uuidna",
+    "algorithm": "ML-DSA-87",
+    "operation": "sign → verify",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble → uuidna",
+    "algorithm": "LMS",
+    "operation": "sign → verify",
+    "status": "UNSUPPORTED",
+    "reason": "No adapter capability"
+  },
+  {
+    "provider": "noble → openssl",
+    "algorithm": "SHA-384",
+    "operation": "digest equality",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble → openssl",
+    "algorithm": "SHA-512",
+    "operation": "digest equality",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble → openssl",
+    "algorithm": "AES-256-GCM",
+    "operation": "encrypt → decrypt",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble → openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "sender → receiver",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble → openssl",
+    "algorithm": "ML-DSA-87",
+    "operation": "sign → verify",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble → openssl",
+    "algorithm": "LMS",
+    "operation": "sign → verify",
+    "status": "UNSUPPORTED",
+    "reason": "No adapter capability"
+  },
+  {
+    "provider": "noble → noble",
+    "algorithm": "SHA-384",
+    "operation": "digest equality",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble → noble",
+    "algorithm": "SHA-512",
+    "operation": "digest equality",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble → noble",
+    "algorithm": "AES-256-GCM",
+    "operation": "encrypt → decrypt",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble → noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "sender → receiver",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble → noble",
+    "algorithm": "ML-DSA-87",
+    "operation": "sign → verify",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble → noble",
+    "algorithm": "LMS",
+    "operation": "sign → verify",
+    "status": "UNSUPPORTED",
+    "reason": "No adapter capability"
+  }
+]

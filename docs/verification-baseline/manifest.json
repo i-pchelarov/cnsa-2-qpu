@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-27T14:37:45.705Z",
+  "revision": "21abe4dc8de78b8b4c51390c944d0101318a2309",
+  "dirty": false,
+  "runtime": {
+    "node": "v26.12.1",
+    "openssl": "3.5.9",
+    "os": "darwin",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) i9-9880H CPU @ 2.30GHz",
+    "chrome": "159.0.8154.113"
+  },
+  "versions": {
+    "@cnsa-2-qpu/domain": "0.1.0-private",
+    "@cnsa-2-qpu/ml-kem": "0.2.0-private",
+    "@noble/post-quantum": "0.8.0",
+    "@noble/hashes": "2.5.0",
+    "@noble/ciphers": "2.1.1",
+    "playwright-core": "1.56.1",
+    "esbuild": "0.25.12"
+  },
+  "config": {
+    "task": "all",
+    "providers": [
+      "uuidna",
+      "openssl",
+      "noble"
+    ],
+    "algorithms": [
+      "SHA-384",
+      "SHA-512",
+      "AES-256-GCM",
+      "ML-KEM-1024",
+      "ML-DSA-87",
+      "LMS"
+    ],
+    "rounds": 20,
+    "visible": false
+  },
+  "fixtures": {
+    "test/vectors/ML-KEM-keyGen-FIPS203.json": "1708c2d54d17a53577cd56694c002ef7a6687baaf05d567a077fee770a56d713",
+    "test/vectors/ML-KEM-encapDecap-FIPS203.json": "42d4cf0816c9998fd43259ffd28773944be096a94dff2140346fa3f6de75f055",
+    "test/vectors/cnsa.json": "9d7aebcc808216b9238b7c4ab04f4e7c39c561cc35546e48c4eb9f8913248b40",
+    "benchmark/extra.json": "af7ab7213e691496813f4a679562fdcc447ba4617de505bc20241ad61cff803f"
+  },
+  "capabilities": {
+    "uuidna": {
+      "SHA-384": [
+        "digest",
+        "stream"
+      ],
+      "SHA-512": [
+        "digest",
+        "stream"
+      ],
+      "AES-256-GCM": [
+        "encrypt",
+        "decrypt"
+      ],
+      "ML-KEM-1024": [
+        "keygen",
+        "encapsulate",
+        "decapsulate"
+      ],
+      "ML-DSA-87": [
+        "keygen",
+        "sign",
+        "verify"
+      ],
+      "LMS": [
+        "sign",
+        "verify"
+      ]
+    },
+    "openssl": {
+      "SHA-384": [
+        "digest",
+        "stream"
+      ],
+      "SHA-512": [
+        "digest",
+        "stream"
+      ],
+      "AES-256-GCM": [
+        "encrypt",
+        "decrypt"
+      ],
+      "ML-KEM-1024": [
+        "keygen",
+        "encapsulate",
+        "decapsulate"
+      ],
+      "ML-DSA-87": [
+        "keygen",
+        "sign",
+        "verify"
+      ],
+      "LMS": []
+    },
+    "noble": {
+      "SHA-384": [
+        "digest",
+        "stream"
+      ],
+      "SHA-512": [
+        "digest",
+        "stream"
+      ],
+      "AES-256-GCM": [
+        "encrypt",
+        "decrypt"
+      ],
+      "ML-KEM-1024": [
+        "keygen",
+        "encapsulate",
+        "decapsulate"
+      ],
+      "ML-DSA-87": [
+        "keygen",
+        "sign",
+        "verify"
+      ],
+      "LMS": []
+    }
+  },
+  "files": {
+    "correctness": {
+      "sha256": "63646831888ab70e8a719f8cc9e2d4012c8913343235acb0538de5d45e059ec8",
+      "PASS": 338,
+      "FAIL": 0,
+      "UNSUPPORTED": 11,
+      "SKIPPED": 0
+    },
+    "interoperability": {
+      "sha256": "d501ac210e417e47809f143b7b468fc4f7e1fc575909ff5c679b46a6698be843",
+      "PASS": 46,
+      "FAIL": 0,
+      "UNSUPPORTED": 8,
+      "SKIPPED": 0
+    },
+    "handshake": {
+      "sha256": "c0b4569938ece1fed9147b4659f8484a33c0b3d23f1913ccea18d002b835a84b",
+      "PASS": 36,
+      "FAIL": 0,
+      "UNSUPPORTED": 0,
+      "SKIPPED": 0
+    },
+    "performance": {
+      "sha256": "ed261a52ab08873d73814e8f5c10aa74d4468763ed383b68c6c1c5b666650e2f",
+      "PASS": 26,
+      "FAIL": 0,
+      "UNSUPPORTED": 4,
+      "SKIPPED": 0
+    }
+  },
+  "counts": {
+    "PASS": 446,
+    "FAIL": 0,
+    "UNSUPPORTED": 23,
+    "SKIPPED": 0
+  },
+  "finished": "2026-12-27T14:38:05.313Z"
+}

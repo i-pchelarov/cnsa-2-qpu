@@ -1,0 +1,218 @@
+[
+  {
+    "provider": "uuidna browser → uuidna server",
+    "algorithm": "session",
+    "operation": "valid",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna browser → uuidna server",
+    "algorithm": "session",
+    "operation": "wrong-server",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna browser → uuidna server",
+    "algorithm": "session",
+    "operation": "wrong-client",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna browser → uuidna server",
+    "algorithm": "session",
+    "operation": "confirmation",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna browser → uuidna server",
+    "algorithm": "session",
+    "operation": "replay",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna browser → uuidna server",
+    "algorithm": "session",
+    "operation": "tamper",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna browser → openssl server",
+    "algorithm": "session",
+    "operation": "valid",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna browser → openssl server",
+    "algorithm": "session",
+    "operation": "wrong-server",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna browser → openssl server",
+    "algorithm": "session",
+    "operation": "wrong-client",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna browser → openssl server",
+    "algorithm": "session",
+    "operation": "confirmation",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna browser → openssl server",
+    "algorithm": "session",
+    "operation": "replay",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna browser → openssl server",
+    "algorithm": "session",
+    "operation": "tamper",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna browser → noble server",
+    "algorithm": "session",
+    "operation": "valid",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna browser → noble server",
+    "algorithm": "session",
+    "operation": "wrong-server",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna browser → noble server",
+    "algorithm": "session",
+    "operation": "wrong-client",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna browser → noble server",
+    "algorithm": "session",
+    "operation": "confirmation",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna browser → noble server",
+    "algorithm": "session",
+    "operation": "replay",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna browser → noble server",
+    "algorithm": "session",
+    "operation": "tamper",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble browser → uuidna server",
+    "algorithm": "session",
+    "operation": "valid",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble browser → uuidna server",
+    "algorithm": "session",
+    "operation": "wrong-server",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble browser → uuidna server",
+    "algorithm": "session",
+    "operation": "wrong-client",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble browser → uuidna server",
+    "algorithm": "session",
+    "operation": "confirmation",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble browser → uuidna server",
+    "algorithm": "session",
+    "operation": "replay",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble browser → uuidna server",
+    "algorithm": "session",
+    "operation": "tamper",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble browser → openssl server",
+    "algorithm": "session",
+    "operation": "valid",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble browser → openssl server",
+    "algorithm": "session",
+    "operation": "wrong-server",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble browser → openssl server",
+    "algorithm": "session",
+    "operation": "wrong-client",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble browser → openssl server",
+    "algorithm": "session",
+    "operation": "confirmation",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble browser → openssl server",
+    "algorithm": "session",
+    "operation": "replay",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble browser → openssl server",
+    "algorithm": "session",
+    "operation": "tamper",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble browser → noble server",
+    "algorithm": "session",
+    "operation": "valid",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble browser → noble server",
+    "algorithm": "session",
+    "operation": "wrong-server",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble browser → noble server",
+    "algorithm": "session",
+    "operation": "wrong-client",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble browser → noble server",
+    "algorithm": "session",
+    "operation": "confirmation",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble browser → noble server",
+    "algorithm": "session",
+    "operation": "replay",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble browser → noble server",
+    "algorithm": "session",
+    "operation": "tamper",
+    "status": "PASS"
+  }
+]

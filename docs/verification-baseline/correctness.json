@@ -1,0 +1,2749 @@
+[
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-51",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-52",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-53",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-54",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-55",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-56",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-57",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-58",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-59",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-60",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-61",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-62",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-63",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-64",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-65",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-66",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-67",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-68",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-69",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-70",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-71",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-72",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-73",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-74",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-75",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-51",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-52",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-53",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-54",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-55",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-56",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-57",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-58",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-59",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-60",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-61",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-62",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-63",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-64",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-65",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-66",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-67",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-68",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-69",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-70",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-71",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-72",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-73",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-74",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-75",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-96",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-97",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-98",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-99",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-100",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-101",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-102",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-103",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-104",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-105",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-146",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-147",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-148",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-149",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-150",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-151",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-152",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-153",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-154",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-155",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-156",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-157",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-158",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-159",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-160",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-161",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-162",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-163",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-164",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-165",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-1",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-2",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-3",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-4",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-5",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-6",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-7",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-8",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-9",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-10",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-11",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-12",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-13",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-14",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-15",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-16",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-17",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-18",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-19",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-20",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "SHA-384",
+    "operation": "digest and stream",
+    "fixture": "Len 0",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "SHA-384",
+    "operation": "digest and stream",
+    "fixture": "Len 8",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "SHA-384",
+    "operation": "digest and stream",
+    "fixture": "Len 16",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "SHA-512",
+    "operation": "digest and stream",
+    "fixture": "Len 0",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "SHA-512",
+    "operation": "digest and stream",
+    "fixture": "Len 8",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "SHA-512",
+    "operation": "digest and stream",
+    "fixture": "Len 16",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "AES-256-GCM",
+    "operation": "encrypt, decrypt and reject changed tag",
+    "fixture": "PT 0, Count 0",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "AES-256-GCM",
+    "operation": "encrypt, decrypt and reject changed tag",
+    "fixture": "PT 128, Count 0",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-DSA-87",
+    "operation": "verify",
+    "fixture": "tg5 tc63",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-DSA-87",
+    "operation": "verify",
+    "fixture": "tg5 tc66",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "LMS",
+    "operation": "verify",
+    "fixture": "tg1 tc1",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "LMS",
+    "operation": "verify",
+    "fixture": "tg1 tc3",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "LMS",
+    "operation": "verify",
+    "fixture": "tg2 tc6",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "LMS",
+    "operation": "verify",
+    "fixture": "tg2 tc7",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "ML-DSA-87",
+    "operation": "fresh signature and altered message",
+    "status": "PASS"
+  },
+  {
+    "provider": "uuidna",
+    "algorithm": "LMS",
+    "operation": "fresh signature and altered message",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-51",
+    "coverage": "seeded public key only",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-52",
+    "coverage": "seeded public key only",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-53",
+    "coverage": "seeded public key only",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-54",
+    "coverage": "seeded public key only",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-55",
+    "coverage": "seeded public key only",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-56",
+    "coverage": "seeded public key only",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-57",
+    "coverage": "seeded public key only",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-58",
+    "coverage": "seeded public key only",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-59",
+    "coverage": "seeded public key only",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-60",
+    "coverage": "seeded public key only",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-61",
+    "coverage": "seeded public key only",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-62",
+    "coverage": "seeded public key only",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-63",
+    "coverage": "seeded public key only",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-64",
+    "coverage": "seeded public key only",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-65",
+    "coverage": "seeded public key only",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-66",
+    "coverage": "seeded public key only",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-67",
+    "coverage": "seeded public key only",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-68",
+    "coverage": "seeded public key only",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-69",
+    "coverage": "seeded public key only",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-70",
+    "coverage": "seeded public key only",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-71",
+    "coverage": "seeded public key only",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-72",
+    "coverage": "seeded public key only",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-73",
+    "coverage": "seeded public key only",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-74",
+    "coverage": "seeded public key only",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-75",
+    "coverage": "seeded public key only",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-51",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-52",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-53",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-54",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-55",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-56",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-57",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-58",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-59",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-60",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-61",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-62",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-63",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-64",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-65",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-66",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-67",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-68",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-69",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-70",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-71",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-72",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-73",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-74",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-75",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-96",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-97",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-98",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-99",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-100",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-101",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-102",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-103",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-104",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-105",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-146",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-147",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-148",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-149",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-150",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-151",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-152",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-153",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-154",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-155",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-156",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-157",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-158",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-159",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-160",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-161",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-162",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-163",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-164",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-165",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-1",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-2",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-3",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-4",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-5",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-6",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-7",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-8",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-9",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-10",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-11",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-12",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-13",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-14",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-15",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-16",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-17",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-18",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-19",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-20",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-KEM-1024",
+    "operation": "deterministic encapsulation with supplied coins",
+    "status": "UNSUPPORTED",
+    "reason": "No adapter capability"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "SHA-384",
+    "operation": "digest and stream",
+    "fixture": "Len 0",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "SHA-384",
+    "operation": "digest and stream",
+    "fixture": "Len 8",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "SHA-384",
+    "operation": "digest and stream",
+    "fixture": "Len 16",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "SHA-512",
+    "operation": "digest and stream",
+    "fixture": "Len 0",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "SHA-512",
+    "operation": "digest and stream",
+    "fixture": "Len 8",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "SHA-512",
+    "operation": "digest and stream",
+    "fixture": "Len 16",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "AES-256-GCM",
+    "operation": "encrypt, decrypt and reject changed tag",
+    "fixture": "PT 0, Count 0",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "AES-256-GCM",
+    "operation": "encrypt, decrypt and reject changed tag",
+    "fixture": "PT 128, Count 0",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-DSA-87",
+    "operation": "verify",
+    "fixture": "tg5 tc63",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-DSA-87",
+    "operation": "verify",
+    "fixture": "tg5 tc66",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "LMS",
+    "operation": "verify",
+    "fixture": "tg1 tc1",
+    "status": "UNSUPPORTED",
+    "reason": "No adapter capability"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "LMS",
+    "operation": "verify",
+    "fixture": "tg1 tc3",
+    "status": "UNSUPPORTED",
+    "reason": "No adapter capability"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "LMS",
+    "operation": "verify",
+    "fixture": "tg2 tc6",
+    "status": "UNSUPPORTED",
+    "reason": "No adapter capability"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "LMS",
+    "operation": "verify",
+    "fixture": "tg2 tc7",
+    "status": "UNSUPPORTED",
+    "reason": "No adapter capability"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "ML-DSA-87",
+    "operation": "fresh signature and altered message",
+    "status": "PASS"
+  },
+  {
+    "provider": "openssl",
+    "algorithm": "LMS",
+    "operation": "fresh signature and altered message",
+    "status": "UNSUPPORTED",
+    "reason": "No adapter capability"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-51",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-52",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-53",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-54",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-55",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-56",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-57",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-58",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-59",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-60",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-61",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-62",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-63",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-64",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-65",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-66",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-67",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-68",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-69",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-70",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-71",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-72",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-73",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-74",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "keyGen",
+    "fixture": "keyGen-75",
+    "coverage": "seeded public and expanded private keys",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-51",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-52",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-53",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-54",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-55",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-56",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-57",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-58",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-59",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-60",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-61",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-62",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-63",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-64",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-65",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-66",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-67",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-68",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-69",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-70",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-71",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-72",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-73",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-74",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulation",
+    "fixture": "encapsulation-75",
+    "coverage": "exact deterministic encapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-96",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-97",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-98",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-99",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-100",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-101",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-102",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-103",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-104",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulation",
+    "fixture": "decapsulation-105",
+    "coverage": "exact decapsulation",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-146",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-147",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-148",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-149",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-150",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-151",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-152",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-153",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-154",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "decapsulationKeyCheck",
+    "fixture": "decapsulationKeyCheck-155",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-156",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-157",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-158",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-159",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-160",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-161",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-162",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-163",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-164",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "encapsulationKeyCheck",
+    "fixture": "encapsulationKeyCheck-165",
+    "coverage": "key acceptance or rejection",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-1",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-2",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-3",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-4",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-5",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-6",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-7",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-8",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-9",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-10",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-11",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-12",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-13",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-14",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-15",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-16",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-17",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-18",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-19",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-KEM-1024",
+    "operation": "local",
+    "fixture": "local-20",
+    "coverage": "saved ciphertext decapsulation and randomized agreement",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "SHA-384",
+    "operation": "digest and stream",
+    "fixture": "Len 0",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "SHA-384",
+    "operation": "digest and stream",
+    "fixture": "Len 8",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "SHA-384",
+    "operation": "digest and stream",
+    "fixture": "Len 16",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "SHA-512",
+    "operation": "digest and stream",
+    "fixture": "Len 0",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "SHA-512",
+    "operation": "digest and stream",
+    "fixture": "Len 8",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "SHA-512",
+    "operation": "digest and stream",
+    "fixture": "Len 16",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "AES-256-GCM",
+    "operation": "encrypt, decrypt and reject changed tag",
+    "fixture": "PT 0, Count 0",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "AES-256-GCM",
+    "operation": "encrypt, decrypt and reject changed tag",
+    "fixture": "PT 128, Count 0",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-DSA-87",
+    "operation": "verify",
+    "fixture": "tg5 tc63",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-DSA-87",
+    "operation": "verify",
+    "fixture": "tg5 tc66",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "LMS",
+    "operation": "verify",
+    "fixture": "tg1 tc1",
+    "status": "UNSUPPORTED",
+    "reason": "No adapter capability"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "LMS",
+    "operation": "verify",
+    "fixture": "tg1 tc3",
+    "status": "UNSUPPORTED",
+    "reason": "No adapter capability"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "LMS",
+    "operation": "verify",
+    "fixture": "tg2 tc6",
+    "status": "UNSUPPORTED",
+    "reason": "No adapter capability"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "LMS",
+    "operation": "verify",
+    "fixture": "tg2 tc7",
+    "status": "UNSUPPORTED",
+    "reason": "No adapter capability"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "ML-DSA-87",
+    "operation": "fresh signature and altered message",
+    "status": "PASS"
+  },
+  {
+    "provider": "noble",
+    "algorithm": "LMS",
+    "operation": "fresh signature and altered message",
+    "status": "UNSUPPORTED",
+    "reason": "No adapter capability"
+  }
+]
