@@ -5,7 +5,7 @@ import {listen} from './server.mjs'
 import {check} from '../checks.mjs'
 import assert from 'node:assert/strict'
 
-export async function handshake(adapters,visible=false){
+export async function handshake(adapters,visible=false,runtime={}){
   const clients=adapters.filter(a=>a.provider.id!=='openssl')
   if(!clients.length)return [{provider:'openssl',algorithm:'session',operation:'browser',status:'UNSUPPORTED',reason:'Node backend cannot run in Chrome'}]
   const js=await build({entryPoints:[fileURLToPath(new URL('browser.mjs',import.meta.url))],
@@ -16,6 +16,7 @@ export async function handshake(adapters,visible=false){
   try{
     browser=await chromium.launch({executablePath:process.env.CHROME??'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
       headless:!visible,args:['--disable-background-networking','--ignore-certificate-errors-spki-list='+host.pin]})
+    runtime.chrome=browser.version()
     const page=await browser.newPage()
     await page.goto(host.origin)
     for(const {provider:c} of clients)for(const {provider:s} of adapters){
