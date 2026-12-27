@@ -9,6 +9,7 @@
     "dist",
     "LICENSE",
     "CNSA.md",
+    "IMPLEMENTATION.md",
     "benchmark/*.mjs",
     "benchmark/extra.json",
     "test/vectors/ML-KEM-*.json"
