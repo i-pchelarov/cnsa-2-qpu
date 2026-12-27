@@ -19,3 +19,6 @@ TS
 tsc --strict --module NodeNext --target ES2022 check.mts
 node check.mjs
 echo 'PASS packed ESM and declarations'
+node node_modules/@cnsa-2-qpu/ml-kem/benchmark/run.mjs --rounds 1 --output latency.log
+grep -q 'DECAPSULATE · 95 calls' latency.log
+echo 'PASS standalone benchmark from offline package'

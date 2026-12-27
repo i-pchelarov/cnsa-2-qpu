@@ -7,7 +7,10 @@
   "sideEffects": false,
   "files": [
     "dist",
-    "LICENSE"
+    "LICENSE",
+    "benchmark/*.mjs",
+    "benchmark/extra.json",
+    "test/vectors/*.json"
   ],
   "types": "./dist/index.d.ts",
   "exports": {
@@ -26,6 +29,7 @@
   },
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "test": "npm run build && node test/run.mjs && node --permission --allow-fs-read=. test/isolation.mjs"
+    "test": "npm run build && node test/run.mjs && node --permission --allow-fs-read=. test/isolation.mjs",
+    "benchmark": "node benchmark/run.mjs"
   }
 }

@@ -1,0 +1,39 @@
+ML-KEM-1024 latency · 2026-12-27T10:31:47.374Z
+Node v26.12.1 · OpenSSL 3.5.9 · Intel(R) Core(TM) i9-9880H CPU @ 2.30GHz
+100 fixtures (80 NIST + 20 local) · 95 eligible per operation
+200 warm-ups per series · 20 passes · key generation and import excluded
+All times in µs. Histogram bins include the lower bound. Counts use a shared scale per operation.
+
+ENCAPSULATE · 1900 calls per implementation
+Statistic                                   Node                        UUIDNA
+mean                                      628.15                       9756.21
+p95                                      1463.79                      20581.50
+p99                                      5913.84                      30246.93
+Range (µs)                            Node count                  UUIDNA count
+128–256                                 #     42                             0
+256–512              ####################   1584                             0
+512–1024                               ##    152                             0
+1024–2048                               #     48                             0
+2048–4096                               #     33                      #     36
+4096–8192                               #     30          #############    973
+8192–16384                              #      7              #########    712
+16384–32768                             #      4                    ###    165
+32768–65536                                    0                      #     13
+65536–131072                                   0                      #      1
+
+DECAPSULATE · 1900 calls per implementation
+Statistic                                   Node                        UUIDNA
+mean                                      635.85                       9547.53
+p95                                      1256.30                      17853.22
+p99                                      4851.97                      25313.67
+Range (µs)                            Node count                  UUIDNA count
+128–256                                 #     15                             0
+256–512              ####################   1465                             0
+512–1024                            #####    310                             0
+1024–2048                               #     54                             0
+2048–4096                               #     35                      #     10
+4096–8192                               #     14         ##############    991
+8192–16384                              #      6            ###########    769
+16384–32768                             #      1                     ##    124
+32768–65536                                    0                      #      5
+65536–131072                                   0                      #      1
