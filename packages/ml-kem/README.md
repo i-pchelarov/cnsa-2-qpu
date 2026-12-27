@@ -1,4 +1,6 @@
-# Private FIPS 203 ML-KEM package
+# Private UUIDNA CNSA 2.0 algorithm package
+
+See [Node exports and the six algorithm examples](CNSA.md) for hashes, AES-GCM, KEM, ML-DSA and LMS/HSS.
 
 This local adaptation of [UUIDNA QPU](https://github.com/uuidna/qpu/tree/1b2f8bbe5ad5a5f92dda9d1f81f746bb6e906ce3) by Tsvetan Rouschev is for private research. Retain the [upstream license](LICENSE). No publication or distribution is intended.
 
@@ -6,7 +8,7 @@ This local adaptation of [UUIDNA QPU](https://github.com/uuidna/qpu/tree/1b2f8bb
 
 The built ES modules and TypeScript declarations are in dist. No runtime npm package, Node built-in, filesystem, HTTP client, MCP server or WASM loader is required. Fresh randomness comes from the platform's crypto.getRandomValues. Use a modern browser or Node with global Web Crypto.
 
-From a local consumer run `npm install --offline --ignore-scripts /absolute/path/to/cnsa-2-qpu/packages/ml-kem`. The package root and /fips203 expose the same API as /ml-kem. FIPS 203 specifies ML-KEM, so all three entry points use one implementation.
+From a local consumer run `npm install --offline --ignore-scripts /absolute/path/to/cnsa-2-qpu/packages/ml-kem`. The root and /node include the complete suite. The /fips203 and /ml-kem entry points keep the KEM-only API.
 
 ```ts
 import { ML_KEM_1024 as kem } from '@cnsa-2-qpu/ml-kem/fips203'

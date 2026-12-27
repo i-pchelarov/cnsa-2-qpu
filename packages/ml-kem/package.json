@@ -1,6 +1,6 @@
 {
   "name": "@cnsa-2-qpu/ml-kem",
-  "version": "0.1.0-private",
+  "version": "0.2.0-private",
   "private": true,
   "license": "CC-BY-NC-ND-4.0",
   "type": "module",
@@ -8,28 +8,78 @@
   "files": [
     "dist",
     "LICENSE",
+    "CNSA.md",
     "benchmark/*.mjs",
     "benchmark/extra.json",
-    "test/vectors/*.json"
+    "test/vectors/ML-KEM-*.json"
   ],
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
-      "import": "./dist/index.js"
+      "node": "./dist/index.js",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
     },
     "./fips203": {
-      "types": "./dist/index.d.ts",
-      "import": "./dist/index.js"
+      "types": "./dist/ml-kem.d.ts",
+      "node": "./dist/ml-kem.js",
+      "import": "./dist/ml-kem.js",
+      "default": "./dist/ml-kem.js"
     },
     "./ml-kem": {
       "types": "./dist/ml-kem.d.ts",
-      "import": "./dist/ml-kem.js"
+      "node": "./dist/ml-kem.js",
+      "import": "./dist/ml-kem.js",
+      "default": "./dist/ml-kem.js"
+    },
+    "./node": {
+      "types": "./dist/index.d.ts",
+      "node": "./dist/index.js",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./cnsa": {
+      "types": "./dist/cnsa.d.ts",
+      "node": "./dist/cnsa.js",
+      "import": "./dist/cnsa.js",
+      "default": "./dist/cnsa.js"
+    },
+    "./fips204": {
+      "types": "./dist/ml-dsa.d.ts",
+      "node": "./dist/ml-dsa.js",
+      "import": "./dist/ml-dsa.js",
+      "default": "./dist/ml-dsa.js"
+    },
+    "./ml-dsa": {
+      "types": "./dist/ml-dsa.d.ts",
+      "node": "./dist/ml-dsa.js",
+      "import": "./dist/ml-dsa.js",
+      "default": "./dist/ml-dsa.js"
+    },
+    "./sha2": {
+      "types": "./dist/sha2.d.ts",
+      "node": "./dist/sha2.js",
+      "import": "./dist/sha2.js",
+      "default": "./dist/sha2.js"
+    },
+    "./aes-256-gcm": {
+      "types": "./dist/aes-256-gcm.d.ts",
+      "node": "./dist/aes-256-gcm.js",
+      "import": "./dist/aes-256-gcm.js",
+      "default": "./dist/aes-256-gcm.js"
+    },
+    "./hss-lms": {
+      "types": "./dist/hss-lms.d.ts",
+      "node": "./dist/hss-lms.js",
+      "import": "./dist/hss-lms.js",
+      "default": "./dist/hss-lms.js"
     }
   },
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "test": "npm run build && node test/run.mjs && node --permission --allow-fs-read=. test/isolation.mjs",
+    "test": "npm run build && node test/run.mjs && node --permission --allow-fs-read=. test/isolation.mjs && node --permission --allow-fs-read=. test/cnsa.mjs",
     "benchmark": "node benchmark/run.mjs"
-  }
+  },
+  "main": "./dist/index.js"
 }
