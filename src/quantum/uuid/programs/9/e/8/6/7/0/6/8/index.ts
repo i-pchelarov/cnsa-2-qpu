@@ -16,12 +16,10 @@ export const utf8 = (s: string): Uint8Array => ENCODER.encode(s)
 export const hex = (b: Uint8Array): string => [...b].map((x) => x.toString(16).padStart(2, '0')).join('')
 /** The bytes of a hex string (either case); throws on an odd length or a non-hex digit rather than reading a wrong byte. */
 export const unhex = (s: string): Uint8Array => { if (s.length % 2 || /[^0-9a-f]/i.test(s)) throw new RangeError(PROSE.quantumProcessingHashes_unhex); return Uint8Array.from({ length: s.length / 2 }, (_, i) => parseInt(s.slice(2 * i, 2 * i + 2), 16)) }
-/** A scheme's key pair: the half to publish and the half to keep. */
-export type KeyPair = { publicKey: Uint8Array; secretKey: Uint8Array }
-/** n bytes from the platform's cryptographic generator. */
-export const randomBytes = (n: number): Uint8Array => crypto.getRandomValues(new Uint8Array(n))
-/** Equal length and bytes, in time independent of where they differ. */
-export const equalBytes = (a: Uint8Array, b: Uint8Array): boolean => { if (a.length !== b.length) return false; let d = 0; for (let i = 0; i < a.length; i += 1) d |= a[i]! ^ b[i]!; return d === 0 }
+import { type KeyPair, randomBytes, equalBytes, concatBytes } from '../../../../../../../../../../../../packages/ml-kem/src/bytes.ts'
+export { type KeyPair, randomBytes, equalBytes, concatBytes }
+import { keccakF, SPONGES, s224, s384, sha3_256, sha3_512, shake128, shake256 } from '../../../../../../../../../../../../packages/ml-kem/src/fips202.ts'
+export { SPONGES, sha3_256, sha3_512, shake128, shake256 }
 /** The Merkle–Damgård padding SHA-256, SHA-1 (big-endian) and MD5 (little-endian) share: the message, 0x80, zeros to a 64-byte block, its bit length last. */
 const mdPad = (message: Uint8Array, le = false, bitLength = message.length * 8): DataView => {
   if (!Number.isSafeInteger(bitLength) || bitLength < 0 || bitLength > message.length * 8) throw new RangeError(PROSE.quantumProcessingHashes_bitLength)
@@ -94,8 +92,6 @@ export const sameHex = (a: string, b: string): boolean => { if (a.length !== b.l
 
 /** RFC 6962 Merkle tree over SHA-256: the Certificate Transparency log the attest tool reads a tree head of IS this tree; a client verifies an
  *  entry's inclusion here. Empty = SHA-256(); leaf = SHA-256(0x00 ‖ d); node = SHA-256(0x01 ‖ left ‖ right); the split is the largest power of two below n. */
-/** The bytes of each part in order, in one new array. */
-export const concatBytes = (...a: Uint8Array[]): Uint8Array => { const n = a.reduce((s, x) => s + x.length, 0), o = new Uint8Array(n); let p = 0; for (const x of a) { o.set(x, p); p += x.length } return o }
 const LEAF = new Uint8Array([0]), NODE = new Uint8Array([1])
 const splitPow2 = (n: number): number => { let k = 1; while (k * 2 < n) k *= 2; return k }
 export const merkleLeafHash = (d: Uint8Array): Uint8Array => sha256(concatBytes(LEAF, d))
@@ -286,52 +282,6 @@ export type AcvpPort = (group: never, test: never) => void
 /** A slim adapter from a pinned file that is not ACVP (an archive, a draft's vectors) to the product it checks: asserts on the bytes. */
 export type PinPort = (bytes: Uint8Array) => void
 
-/** SHA-3 and SHAKE (FIPS 202), pure Keccak-f[1600] over 64-bit lanes held as 32-bit halves: the sponge hash family beside SHA-2, for domains that require Keccak; KAT-verified, never a stub. */
-const KECCAK_RC: readonly bigint[] = [0x1n, 0x8082n, 0x800000000000808an, 0x8000000080008000n, 0x808bn, 0x80000001n, 0x8000000080008081n, 0x8000000000008009n, 0x8an, 0x88n, 0x80008009n, 0x8000000an, 0x8000808bn, 0x800000000000008bn, 0x8000000000008089n, 0x8000000000008003n, 0x8000000000008002n, 0x8000000000000080n, 0x800an, 0x800000008000000an, 0x8000000080008081n, 0x8000000000008080n, 0x80000001n, 0x8000000080008008n]
-/** Keccak-f[1600] on 32-bit halves (lane i is s[2i] low, s[2i+1] high), its ρ offsets and π positions walked from (1, 0) by
- *  (x, y) → (y, 2x + 3y) as FIPS 202 §3.2.2-3 define them, so a permutation allocates nothing. */
-const KECCAK_PI: number[] = [], KECCAK_RHO: number[] = []
-for (let t = 0, x = 1, y = 0; t < 24; t += 1) { const X = y, Y = (2 * x + 3 * y) % 5; KECCAK_PI.push(X + 5 * Y); KECCAK_RHO.push((((t + 1) * (t + 2)) / 2) % 64); x = X; y = Y }
-const RC_LO = Uint32Array.from(KECCAK_RC, (r) => Number(r & 0xffffffffn)), RC_HI = Uint32Array.from(KECCAK_RC, (r) => Number(r >> 32n))
-const KECCAK_C = new Uint32Array(10)
-const keccakF = (s: Uint32Array): void => {
-  for (let round = 0; round < 24; round += 1) {
-    for (let x = 0; x < 10; x += 1) KECCAK_C[x] = s[x]! ^ s[x + 10]! ^ s[x + 20]! ^ s[x + 30]! ^ s[x + 40]!
-    for (let x = 0; x < 10; x += 2) {
-      const p = (x + 8) % 10, n = (x + 2) % 10, lo = KECCAK_C[n]!, hi = KECCAK_C[n + 1]!
-      const dLo = KECCAK_C[p]! ^ ((lo << 1) | (hi >>> 31)), dHi = KECCAK_C[p + 1]! ^ ((hi << 1) | (lo >>> 31))
-      s[x]! ^= dLo; s[x + 1]! ^= dHi; s[x + 10]! ^= dLo; s[x + 11]! ^= dHi; s[x + 20]! ^= dLo; s[x + 21]! ^= dHi; s[x + 30]! ^= dLo; s[x + 31]! ^= dHi; s[x + 40]! ^= dLo; s[x + 41]! ^= dHi
-    }
-    let curLo = s[2]!, curHi = s[3]!
-    for (let t = 0; t < 24; t += 1) {
-      const r = KECCAK_RHO[t]!, i = 2 * KECCAK_PI[t]!, nextLo = s[i]!, nextHi = s[i + 1]!
-      if (r < 32) { s[i] = (curLo << r) | (curHi >>> (32 - r)); s[i + 1] = (curHi << r) | (curLo >>> (32 - r)) }
-      else { const q = r - 32; s[i] = (curHi << q) | (curLo >>> (32 - q)); s[i + 1] = (curLo << q) | (curHi >>> (32 - q)) }
-      curLo = nextLo; curHi = nextHi
-    }
-    // χ on each plane of five lanes (ten halves): a[x] ^= ¬a[x+1] ∧ a[x+2], held in locals so no lane is read after it is written.
-    for (let y = 0; y < 50; y += 10) {
-      const a0 = s[y]!, a1 = s[y + 1]!, a2 = s[y + 2]!, a3 = s[y + 3]!, a4 = s[y + 4]!, a5 = s[y + 5]!, a6 = s[y + 6]!, a7 = s[y + 7]!, a8 = s[y + 8]!, a9 = s[y + 9]!
-      s[y] = a0 ^ (~a2 & a4); s[y + 1] = a1 ^ (~a3 & a5); s[y + 2] = a2 ^ (~a4 & a6); s[y + 3] = a3 ^ (~a5 & a7); s[y + 4] = a4 ^ (~a6 & a8)
-      s[y + 5] = a5 ^ (~a7 & a9); s[y + 6] = a6 ^ (~a8 & a0); s[y + 7] = a7 ^ (~a9 & a1); s[y + 8] = a8 ^ (~a0 & a2); s[y + 9] = a9 ^ (~a1 & a3)
-    }
-    s[0]! ^= RC_LO[round]!; s[1]! ^= RC_HI[round]!
-  }
-}
-/** The sponge over the first bitLength bits of msg (FIPS 202 Appendix B trailing bits), then pad's domain bits and pad10*1. */
-const keccak = (rateBits: number, pad: number, outLen: number, msg: Uint8Array, bitLength = msg.length * 8): Uint8Array => {
-  if (!Number.isSafeInteger(bitLength) || bitLength < 0 || bitLength > msg.length * 8) throw new RangeError(PROSE.quantumProcessingHashes_bitLength)
-  const s = new Uint32Array(50), rate = rateBits / 8, full = bitLength >> 3, partial = bitLength & 7
-  const tail = partial ? ((msg[full]! >> (8 - partial)) & ((1 << partial) - 1)) : 0
-  const padBits = 32 - Math.clz32(pad), trailing = tail | (pad << partial), needByte = partial + padBits >= 8 ? 1 : 0
-  const padded = new Uint8Array(Math.max(1, Math.ceil((full + 1 + needByte) / rate)) * rate); padded.set(msg.subarray(0, full))
-  padded[full] = trailing & 0xff; if (trailing > 0xff) padded[full + 1] = trailing >> 8
-  padded[padded.length - 1] = padded[padded.length - 1]! | 0x80
-  for (let off = 0; off < padded.length; off += rate) { for (let i = 0; i < rate; i += 1) s[i >> 2]! ^= padded[off + i]! << (8 * (i & 3)); keccakF(s) }
-  const out = new Uint8Array(outLen); let got = 0
-  while (got < outLen) { for (let i = 0; i < rate && got < outLen; i += 1) out[got++] = (s[i >> 2]! >>> (8 * (i & 3))) & 0xff; if (got < outLen) keccakF(s) }
-  return out
-}
 /** A streaming FIPS 202 sponge fed in chunks via update() then finalized in digest(), for SHA-3 LDT messages. */
 export const sha3Stream = (rateBits: number, pad: number, outLen: number): Sha512Stream => {
   const s = new Uint32Array(50), rate = rateBits / 8, buf = new Uint8Array(rate)
@@ -358,22 +308,13 @@ export const sha3Stream = (rateBits: number, pad: number, outLen: number): Sha51
   }
   return stream
 }
-/** The six FIPS 202 sponges as their table names them: the rate the 1600-bit state less the capacity, the pad byte the domain suffix's bits
- *  then the first 1 of pad10*1, least significant first (textbook_sponge_width). */
-export const SPONGES = TABLES.SPONGES.map((s) => ({ ...s, rate: 1600 - s.capacity, pad: [...s.suffix, '1'].reduce((n, b, i) => n | (Number(b) << i), 0) }))
-const sponge = (name: string) => { const s = SPONGES.find((x) => x.name === name)!; return (m: Uint8Array, bitLength?: number, outBytes = s.bytes ?? 0) => keccak(s.rate, s.pad, outBytes, m, bitLength) }
 const spongeStream = (name: string) => { const s = SPONGES.find((x) => x.name === name)!; return () => sha3Stream(s.rate, s.pad, s.bytes ?? 0) }
-const [s224, s256, s384, s512, x128, x256] = ['SHA3-224', 'SHA3-256', 'SHA3-384', 'SHA3-512', 'SHAKE128', 'SHAKE256'].map(sponge) as ReturnType<typeof sponge>[]
 export const sha3_224 = (m: Uint8Array, bitLength?: number): Uint8Array => s224!(m, bitLength)
-export const sha3_256 = (m: Uint8Array, bitLength?: number): Uint8Array => s256!(m, bitLength)
 export const sha3_384 = (m: Uint8Array, bitLength?: number): Uint8Array => s384!(m, bitLength)
-export const sha3_512 = (m: Uint8Array, bitLength?: number): Uint8Array => s512!(m, bitLength)
 export const sha3_224Stream = spongeStream('SHA3-224')
 export const sha3_256Stream = spongeStream('SHA3-256')
 export const sha3_384Stream = spongeStream('SHA3-384')
 export const sha3_512Stream = spongeStream('SHA3-512')
-export const shake128 = (m: Uint8Array, outBytes: number, bitLength?: number): Uint8Array => x128!(m, bitLength, outBytes)
-export const shake256 = (m: Uint8Array, outBytes: number, bitLength?: number): Uint8Array => x256!(m, bitLength, outBytes)
 /** The twelve approved hashes by their ACVP names, each over the first bitLength bits of its input. */
 export type HashName = 'SHA2-224' | 'SHA2-256' | 'SHA2-384' | 'SHA2-512' | 'SHA2-512/224' | 'SHA2-512/256' | 'SHA3-224' | 'SHA3-256' | 'SHA3-384' | 'SHA3-512' | 'SHAKE-128' | 'SHAKE-256'
 /** With the last arc of each OID 2.16.840.1.101.3.4.2.x; SHAKE128 at 256 bits and SHAKE256 at 512, as FIPS 186-5, 204 and 205 fix them. */

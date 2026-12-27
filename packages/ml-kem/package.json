@@ -1,0 +1,31 @@
+{
+  "name": "@cnsa-2-qpu/ml-kem",
+  "version": "0.1.0-private",
+  "private": true,
+  "license": "CC-BY-NC-ND-4.0",
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "LICENSE"
+  ],
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./fips203": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./ml-kem": {
+      "types": "./dist/ml-kem.d.ts",
+      "import": "./dist/ml-kem.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node test/run.mjs && node --permission --allow-fs-read=. test/isolation.mjs"
+  }
+}
