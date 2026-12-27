@@ -1,0 +1,15 @@
+{
+  "name":"@cnsa-2-qpu/verification","version":"0.1.0-private","private":true,"type":"module",
+  "dependencies":{
+    "@cnsa-2-qpu/domain":"file:../domain","@cnsa-2-qpu/ml-kem":"file:../ml-kem",
+    "@noble/post-quantum":"0.8.0","@noble/hashes":"2.5.0","@noble/ciphers":"2.1.1",
+    "esbuild":"0.25.12","playwright-core":"1.56.1"
+  },
+  "devDependencies":{"@types/node":"26.0.0","typescript":"5.9.3"},
+  "scripts":{
+    "typecheck":"tsc --noEmit","test":"npm run typecheck && node --test test/*.test.mjs",
+    "verify":"node src/cli.mjs all","verify:correctness":"node src/cli.mjs correctness",
+    "verify:interop":"node src/cli.mjs interoperability","verify:handshake":"node src/cli.mjs handshake",
+    "verify:performance":"node src/cli.mjs performance","verify:report":"node src/cli.mjs report"
+  }
+}
