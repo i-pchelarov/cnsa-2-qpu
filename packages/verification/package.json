@@ -6,7 +6,7 @@
   "dependencies": {
     "@cnsa-2-qpu/domain": "file:../domain",
     "@cnsa-2-qpu/ml-kem": "file:../ml-kem",
-    "@noble/post-quantum": "0.8.0",
+    "@noble/post-quantum": "0.8.1",
     "@noble/hashes": "2.5.0",
     "@noble/ciphers": "2.1.1",
     "esbuild": "0.25.12",
