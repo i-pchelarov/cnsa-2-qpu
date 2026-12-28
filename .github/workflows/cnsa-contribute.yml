@@ -38,7 +38,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
     steps:
-      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: ./.github/actions/setup-lean-env
       - name: Stage 1 & 2 — Scan and follow via Product Catalog (tiers 1-4 + local lockfile + live GitHub discovery)
         id: scan
@@ -169,7 +169,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
     steps:
-      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: ./.github/actions/setup-lean-env
       - name: Stage 3 — Self-patch uuidna/qpu and audit CNSA 2.0 controls
         id: audit
@@ -298,7 +298,7 @@ jobs:
       UPSTREAM_CONTRIBUTE_TOKEN: ${{ secrets.UPSTREAM_CONTRIBUTE_TOKEN || '' }}
       DISPATCH_LIMIT: ${{ inputs.max_upstream || '3' }}
     steps:
-      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: ./.github/actions/setup-lean-env
       - name: Stage 4 — Authorised, Licence-Firewalled & CVD-Compliant CNSA 2.0 Dispatch + Grant Evidence
         run: |
