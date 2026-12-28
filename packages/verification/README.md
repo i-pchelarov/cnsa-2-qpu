@@ -59,3 +59,9 @@ The report command rebuilds the summary from the latest run or --dir after SHA-2
 ### Select handshake roles
 
 Run `node src/cli.mjs handshake --client noble --server openssl` from this package to test one direction. The client runs in Chrome (uuidna or noble) and the server runs in Node (uuidna, openssl or noble). Each omitted role uses all eligible providers. If supplied, `--providers` must include both selected roles. The manifest records explicit selections.
+
+## GitHub Actions
+
+[CNSA verification](../../.github/workflows/cnsa-verification.yml) runs on pull requests into main, pushes to main and manual dispatch. The Ubuntu job uses Node 26, the locked verification dependencies, Chrome and OpenSSL. It builds and tests the standalone package, checks runtime isolation, runs the verification unit tests, benchmarks standalone ML-KEM and executes all four verification phases across UUIDNA, OpenSSL and Noble.
+
+PRs use two timed passes over the existing fixture set. Main and manual runs use 20. Latency is informational on shared runners. Failed checks fail the job. Unsupported cases remain visible in the summary. Download the cnsa-reports artifact within 14 days for the standalone measurements and verification reports. This workflow has read-only repository access and does not publish packages or deploy services.

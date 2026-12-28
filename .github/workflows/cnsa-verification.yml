@@ -1,0 +1,60 @@
+name: CNSA verification
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cnsa-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      ROUNDS: ${{ github.event_name == 'pull_request' && '2' || '20' }}
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version: '26'
+          package-manager-cache: false
+      - name: Install locked verification dependencies
+        run: |
+          npm --prefix packages/verification ci --ignore-scripts --no-audit --no-fund
+          echo "$PWD/packages/verification/node_modules/.bin" >> "$GITHUB_PATH"
+      - name: Build and test standalone algorithms and isolation
+        run: npm --prefix packages/ml-kem test
+      - name: Typecheck and test verification adapters, fixtures and report replay
+        run: npm --prefix packages/verification test
+      - name: Benchmark standalone ML-KEM-1024
+        run: npm --prefix packages/ml-kem run benchmark -- --rounds "$ROUNDS" --json -o "$RUNNER_TEMP/kem.json"
+      - name: Correctness, interoperability, authenticated Chrome handshake and latency
+        working-directory: packages/verification
+        run: |
+          export CHROME="$(command -v google-chrome)"
+          "$CHROME" --version
+          openssl version
+          npm run verify -- --rounds "$ROUNDS"
+      - name: Publish job summary
+        if: always()
+        run: |
+          for report in packages/verification/reports/*/summary.md; do
+            if [[ -f "$report" ]]; then cat "$report" >> "$GITHUB_STEP_SUMMARY"; fi
+          done
+      - uses: actions/upload-artifact@v7.0.2
+        if: always()
+        with:
+          name: cnsa-reports
+          retention-days: 14
+          path: |
+            packages/verification/reports/
+            ${{ runner.temp }}/kem.json
