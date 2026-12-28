@@ -55,3 +55,7 @@ Each KEM direction uses 95 eligible fixtures per pass. The five invalid keys for
 A timestamped reports directory contains manifest.json, phase JSON, summary.md and execution.log. The summary and log include comparison tables and histograms. JSON holds samples in microseconds, fixture IDs, and bin counts indexed by exclusive upper edge. Ratios divide UUIDNA's mean by the other provider's mean. A ratio above one means the other provider completed the workload faster. Measurements reflect this machine and run.
 
 The report command rebuilds the summary from the latest run or --dir after SHA-256 checks. These hashes detect changes against the manifest and are not signed attestations. Failure and zero-pass selections exit nonzero. Unsupported capabilities and skipped stages are counted separately. Reports exclude raw messages, keys and secrets. Keep the generated reports local.
+
+### Select handshake roles
+
+Run `node src/cli.mjs handshake --client noble --server openssl` from this package to test one direction. The client runs in Chrome (uuidna or noble) and the server runs in Node (uuidna, openssl or noble). Each omitted role uses all eligible providers. If supplied, `--providers` must include both selected roles. The manifest records explicit selections.
