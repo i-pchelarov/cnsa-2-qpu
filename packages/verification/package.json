@@ -10,7 +10,7 @@
     "@noble/hashes": "2.5.0",
     "@noble/ciphers": "2.1.1",
     "esbuild": "0.25.12",
-    "playwright-core": "1.56.1"
+    "playwright-core": "1.66.1"
   },
   "devDependencies": {
     "@types/node": "26.0.0",
